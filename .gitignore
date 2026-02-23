@@ -1,0 +1,15 @@
+.env
+.vscode
+.claude/
+.DS_Store
+.pytest_cache
+__pycache__
+
+/datasets/
+/output/
+/models/
+/results/
+*.out
+/all_generate*/
+/generate_data*/
+/extra_repository/
